@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Юридическая помощь</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        header nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        header nav a:hover {
+            color: #1abc9c;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            margin-top: 0;
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .services, .team, .faq-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .service, .member, .faq-item {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service:hover, .member:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        .service {
+            flex: 1 1 calc(30% - 20px);
+            text-align: center;
+        }
+
+        .service img {
+            width: 60px;
+            margin-bottom: 15px;
+        }
+
+        .member {
+            flex: 1 1 calc(30% - 20px);
+            text-align: center;
+        }
+
+        .faq-item {
+            flex: 1 1 100%;
+            cursor: pointer;
+        }
+
+        .faq-question {
+            font-weight: bold;
+            padding: 15px;
+            background-color: #2c3e50;
+            color: #fff;
+            border-radius: 8px;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            padding: 0 15px;
+            background: #ecf0f1;
+            border-radius: 0 0 8px 8px;
+        }
+
+        form input, form textarea, form button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 1em;
+        }
+
+        form button {
+            background-color: #1abc9c;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        form button:hover {
+            background-color: #16a085;
+        }
+
+        footer {
+            background-color: #34495e;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        @media(max-width: 992px) {
+            .service, .member {
+                flex: 1 1 45%;
+            }
+        }
+
+        @media(max-width: 768px) {
+            .service, .member {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#about">О компании</a>
+        <a href="#services">Услуги</a>
+        <a href="#pricing">Цены</a>
+        <a href="#blog">Блог</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacts">Контакты</a>
+    </nav>
+</header>
+
+<!-- Главная -->
+<section id="home">
+    <h2>Добро пожаловать в юридическую помощь</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">Мы предоставляем профессиональные юридические услуги для физических и юридических лиц. Решаем ваши юридические вопросы быстро, безопасно и эффективно.</p>
+</section>
+
+<!-- О компании -->
+<section id="about">
+    <h2>О компании</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">Наша компания работает более 10 лет, обеспечивая клиентам надежную защиту их прав. Команда опытных юристов готова помочь в любых правовых вопросах.</p>
+    <div class="team">
+        <div class="member">
+            <h3>Иван Иванов</h3>
+            <p>Гражданское право</p>
+        </div>
+        <div class="member">
+            <h3>Мария Петрова</h3>
+            <p>Семейное право</p>
+        </div>
+        <div class="member">
+            <h3>Алексей Смирнов</h3>
+            <p>Корпоративное право</p>
+        </div>
+    </div>
+</section>
+
+<!-- Услуги -->
+<section id="services">
+    <h2>Наши услуги</h2>
+    <div class="services">
+        <div class="service">
+            <img src="https://img.icons8.com/ios-filled/100/000000/legal.png" alt="Гражданское право">
+            <h3>Гражданское право</h3>
+            <p>Договоры, споры, наследство, имущество.</p>
+        </div>
+        <div class="service">
+            <img src="https://img.icons8.com/ios-filled/100/000000/family.png" alt="Семейное право">
+            <h3>Семейное право</h3>
+            <p>Разводы, алименты, опека.</p>
+        </div>
+        <div class="service">
+            <img src="https://img.icons8.com/ios-filled/100/000000/briefcase.png" alt="Трудовое право">
+            <h3>Трудовое право</h3>
+            <p>Трудовые споры, увольнения, компенсации.</p>
+        </div>
+        <div class="service">
+            <img src="https://img.icons8.com/ios-filled/100/000000/court.png" alt="Уголовное право">
+            <h3>Уголовное право</h3>
+            <p>Защита в суде, представительство.</p>
+        </div>
+        <div class="service">
+            <img src="https://img.icons8.com/ios-filled/100/000000/company.png" alt="Корпоративное право">
+            <h3>Бизнес и корпоративное право</h3>
+            <p>Регистрация компаний, сопровождение сделок.</p>
+        </div>
+        <div class="service">
+            <img src="https://img.icons8.com/ios-filled/100/000000/consultation.png" alt="Консультации">
+            <h3>Индивидуальные консультации</h3>
+            <p>Онлайн и офлайн консультации с юристами.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Цены -->
+<section id="pricing">
+    <h2>Стоимость услуг</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">Мы предлагаем прозрачные и понятные цены на все услуги. Выбирайте подходящий пакет: Базовый, Расширенный, Полный.</p>
+</section>
+
+<!-- Блог -->
+<section id="blog">
+    <h2>Блог</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">Читайте полезные статьи, разборы кейсов и изменения в законодательстве. Мы делимся знаниями, чтобы вы были в курсе правовых вопросов.</p>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+    <h2>Вопрос-ответ</h2>
+    <div class="faq-container">
+        <div class="faq-item">
+            <div class="faq-question">Как записаться на консультацию?</div>
+            <div class="faq-answer"><p>Вы можете заполнить форму на сайте или позвонить по телефону +7 (123) 456-78-90.</p></div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Какие документы нужны для обращения?</div>
+            <div class="faq-answer"><p>Это зависит от типа услуги, обычно нужны удостоверение личности и документы по делу.</p></div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Можно ли получить консультацию онлайн?</div>
+            <div class="faq-answer"><p>Да, мы проводим консультации как онлайн, так и офлайн.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Контакты -->
+<section id="contacts">
+    <h2>Контакты</h2>
+    <form>
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="email" placeholder="Ваш email" required>
+        <textarea placeholder="Ваш вопрос" rows="5" required></textarea>
+        <button type="submit">Отправить</button>
+    </form>
+    <p>Адрес: г. Москва, ул. Примерная, д.1</p>
+    <p>Телефон: +7 (123) 456-78-90</p>
+</section>
+
+<footer>
+    <p>© 2025 Юридическая помощь. Все права защищены.</p>
+</footer>
+
+<script>
+    // Интерктивный FAQ
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => {
+        item.addEventListener('click', () => {
+            const answer = item.querySelector('.faq-answer');
+            if(answer.style.maxHeight){
+                answer.style.maxHeight = null;
+            } else {
+                faqItems.forEach(i => i.querySelector('.faq-answer').style.maxHeight = null);
+                answer.style.maxHeight = answer.scrollHeight + "px";
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
